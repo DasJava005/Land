@@ -1,4 +1,4 @@
-package org.github.DasJava.land;
+package com.github.DasJava.land;
 
 import org.bukkit.entity.Player;
 

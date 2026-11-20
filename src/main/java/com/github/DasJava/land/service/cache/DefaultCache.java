@@ -1,10 +1,10 @@
-package org.github.DasJava.land.service.cache;
+package com.github.DasJava.land.service.cache;
 
 import com.github.benmanes.caffeine.cache.AsyncLoadingCache;
 import com.github.benmanes.caffeine.cache.Caffeine;
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
-import org.github.DasJava.land.service.repo.LandRepository;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
+import com.github.DasJava.land.service.repo.LandRepository;
 
 import java.time.Duration;
 import java.util.List;

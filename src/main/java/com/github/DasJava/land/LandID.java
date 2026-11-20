@@ -1,8 +1,7 @@
-package org.github.DasJava.land;
+package com.github.DasJava.land;
 
 import org.bukkit.Location;
 
-import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 

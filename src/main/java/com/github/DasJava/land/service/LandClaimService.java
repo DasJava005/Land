@@ -1,9 +1,9 @@
-package org.github.DasJava.land.service;
+package com.github.DasJava.land.service;
 
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
-import org.github.DasJava.land.LandMotd;
-import org.github.DasJava.land.utils.Position3D;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
+import com.github.DasJava.land.LandMotd;
+import com.github.DasJava.land.utils.Position3D;
 
 import java.time.Instant;
 import java.util.List;

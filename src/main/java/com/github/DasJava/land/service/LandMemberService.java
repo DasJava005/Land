@@ -1,8 +1,7 @@
-package org.github.DasJava.land.service;
+package com.github.DasJava.land.service;
 
-import org.github.DasJava.land.LandID;
+import com.github.DasJava.land.LandID;
 
-import java.util.List;
 import java.util.UUID;
 import java.util.concurrent.CompletableFuture;
 

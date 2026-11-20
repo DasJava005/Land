@@ -1,4 +1,4 @@
-package org.github.DasJava.land.listeners;
+package com.github.DasJava.land.listeners;
 
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.sound.Sound;
@@ -7,11 +7,11 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerMoveEvent;
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
-import org.github.DasJava.land.LandMotd;
-import org.github.DasJava.land.events.PlayerLandChangeEvent;
-import org.github.DasJava.land.service.LandService;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
+import com.github.DasJava.land.LandMotd;
+import com.github.DasJava.land.events.PlayerLandChangeEvent;
+import com.github.DasJava.land.service.LandService;
 
 import java.util.Optional;
 import java.util.Set;

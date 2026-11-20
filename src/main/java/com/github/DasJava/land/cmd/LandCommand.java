@@ -1,4 +1,4 @@
-package org.github.DasJava.land.cmd;
+package com.github.DasJava.land.cmd;
 
 import com.github.DasJava005.cmdApi.reflection.annotations.*;
 import net.kyori.adventure.text.Component;
@@ -10,18 +10,17 @@ import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Bukkit;
 import org.bukkit.OfflinePlayer;
 import org.bukkit.entity.Player;
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
-import org.github.DasJava.land.LandMotd;
-import org.github.DasJava.land.service.LandClaimService;
-import org.github.DasJava.land.service.LandMemberService;
-import org.github.DasJava.land.service.LandService;
-import org.github.DasJava.land.service.LandTeleportService;
-import org.github.DasJava.land.utils.MessageProvider;
-import org.github.DasJava.land.utils.Position3D;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
+import com.github.DasJava.land.LandMotd;
+import com.github.DasJava.land.service.LandClaimService;
+import com.github.DasJava.land.service.LandMemberService;
+import com.github.DasJava.land.service.LandService;
+import com.github.DasJava.land.service.LandTeleportService;
+import com.github.DasJava.land.utils.MessageProvider;
+import com.github.DasJava.land.utils.Position3D;
 import org.jspecify.annotations.NonNull;
 
-import javax.swing.text.html.MinimalHTMLWriter;
 import java.util.List;
 import java.util.Objects;
 import java.util.UUID;

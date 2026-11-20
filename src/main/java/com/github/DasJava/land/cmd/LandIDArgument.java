@@ -1,4 +1,4 @@
-package org.github.DasJava.land.cmd;
+package com.github.DasJava.land.cmd;
 
 import com.github.DasJava005.cmdApi.base.arguments.TypeArgument;
 import com.github.DasJava005.cmdApi.base.parser.ParseResult;
@@ -6,7 +6,7 @@ import com.github.DasJava005.cmdApi.base.parser.ParseResult;
 import org.bukkit.Bukkit;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
-import org.github.DasJava.land.LandID;
+import com.github.DasJava.land.LandID;
 
 import java.util.List;
 

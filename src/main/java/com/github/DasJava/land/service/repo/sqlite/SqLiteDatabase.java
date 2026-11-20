@@ -1,4 +1,4 @@
-package org.github.DasJava.land.service.repo.sqlite;
+package com.github.DasJava.land.service.repo.sqlite;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

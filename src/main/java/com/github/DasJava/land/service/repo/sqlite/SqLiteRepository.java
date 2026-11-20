@@ -1,9 +1,9 @@
-package org.github.DasJava.land.service.repo.sqlite;
+package com.github.DasJava.land.service.repo.sqlite;
 
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
-import org.github.DasJava.land.gson.GsonProvider;
-import org.github.DasJava.land.service.repo.LandRepository;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
+import com.github.DasJava.land.gson.GsonProvider;
+import com.github.DasJava.land.service.repo.LandRepository;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

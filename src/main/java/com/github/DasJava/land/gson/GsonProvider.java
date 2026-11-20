@@ -1,8 +1,7 @@
-package org.github.DasJava.land.gson;
+package com.github.DasJava.land.gson;
 
 import com.google.gson.Gson;
-import org.bukkit.Location;
-import org.github.DasJava.land.gson.adapters.InstantTypeAdapter;
+import com.github.DasJava.land.gson.adapters.InstantTypeAdapter;
 
 import java.time.Instant;
 

@@ -1,6 +1,6 @@
-package org.github.DasJava.land;
+package com.github.DasJava.land;
 
-import org.github.DasJava.land.utils.Position3D;
+import com.github.DasJava.land.utils.Position3D;
 
 import java.time.Instant;
 import java.util.ArrayList;

@@ -1,4 +1,4 @@
-package org.github.DasJava.land.gson.adapters;
+package com.github.DasJava.land.gson.adapters;
 
 import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;

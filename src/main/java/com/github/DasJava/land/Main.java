@@ -1,4 +1,4 @@
-package org.github.DasJava.land;
+package com.github.DasJava.land;
 
 import com.github.DasJava005.cmdApi.base.registry.CommandRegistry;
 import com.github.DasJava005.cmdApi.reflection.AnnotationCommandBuilder;
@@ -8,18 +8,18 @@ import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Bukkit;
 import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
-import org.github.DasJava.land.cmd.LandCommand;
-import org.github.DasJava.land.cmd.LandIDArgument;
-import org.github.DasJava.land.listeners.BlockBreakListener;
-import org.github.DasJava.land.listeners.LandChangeListener;
-import org.github.DasJava.land.service.LandClaimService;
-import org.github.DasJava.land.service.LandMemberService;
-import org.github.DasJava.land.service.LandTeleportService;
-import org.github.DasJava.land.service.cache.DefaultCache;
-import org.github.DasJava.land.service.LandService;
-import org.github.DasJava.land.service.repo.sqlite.SqLiteDatabase;
-import org.github.DasJava.land.service.repo.sqlite.SqLiteRepository;
-import org.github.DasJava.land.utils.MessageProvider;
+import com.github.DasJava.land.cmd.LandCommand;
+import com.github.DasJava.land.cmd.LandIDArgument;
+import com.github.DasJava.land.listeners.BlockBreakListener;
+import com.github.DasJava.land.listeners.LandChangeListener;
+import com.github.DasJava.land.service.LandClaimService;
+import com.github.DasJava.land.service.LandMemberService;
+import com.github.DasJava.land.service.LandTeleportService;
+import com.github.DasJava.land.service.cache.DefaultCache;
+import com.github.DasJava.land.service.LandService;
+import com.github.DasJava.land.service.repo.sqlite.SqLiteDatabase;
+import com.github.DasJava.land.service.repo.sqlite.SqLiteRepository;
+import com.github.DasJava.land.utils.MessageProvider;
 
 import java.util.Objects;
 import java.util.concurrent.Executor;

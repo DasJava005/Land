@@ -1,4 +1,4 @@
-package org.github.DasJava.land.utils;
+package com.github.DasJava.land.utils;
 
 import org.bukkit.Location;
 import org.bukkit.World;

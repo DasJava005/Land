@@ -1,11 +1,11 @@
-package org.github.DasJava.land.service;
+package com.github.DasJava.land.service;
 
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.World;
 import org.bukkit.entity.Player;
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
 
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executor;

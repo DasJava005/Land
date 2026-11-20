@@ -1,9 +1,9 @@
-package org.github.DasJava.land.service;
+package com.github.DasJava.land.service;
 
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
-import org.github.DasJava.land.service.cache.LandCache;
-import org.github.DasJava.land.service.repo.LandRepository;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
+import com.github.DasJava.land.service.cache.LandCache;
+import com.github.DasJava.land.service.repo.LandRepository;
 
 import org.jspecify.annotations.Nullable;
 

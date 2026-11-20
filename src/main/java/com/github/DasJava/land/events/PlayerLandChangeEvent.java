@@ -1,10 +1,10 @@
-package org.github.DasJava.land.events;
+package com.github.DasJava.land.events;
 
 import org.bukkit.entity.Player;
 import org.bukkit.event.Cancellable;
 import org.bukkit.event.Event;
 import org.bukkit.event.HandlerList;
-import org.github.DasJava.land.Land;
+import com.github.DasJava.land.Land;
 import org.jetbrains.annotations.NotNull;
 
 public final class PlayerLandChangeEvent extends Event implements Cancellable {

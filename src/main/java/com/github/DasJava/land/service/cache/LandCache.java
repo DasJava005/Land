@@ -1,7 +1,7 @@
-package org.github.DasJava.land.service.cache;
+package com.github.DasJava.land.service.cache;
 
-import org.github.DasJava.land.Land;
-import org.github.DasJava.land.LandID;
+import com.github.DasJava.land.Land;
+import com.github.DasJava.land.LandID;
 import org.jspecify.annotations.Nullable;
 
 import java.util.List;

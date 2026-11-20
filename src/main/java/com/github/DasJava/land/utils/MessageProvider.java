@@ -1,4 +1,4 @@
-package org.github.DasJava.land.utils;
+package com.github.DasJava.land.utils;
 
 import net.kyori.adventure.text.Component;
 import org.bukkit.entity.Player;
