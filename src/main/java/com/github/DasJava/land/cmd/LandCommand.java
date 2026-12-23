@@ -62,6 +62,9 @@ public class LandCommand {
                 return;
             }
 
+            OfflinePlayer owner = Bukkit.getOfflinePlayer(land.owner());
+            String ownerName = owner.getName() != null ? owner.getName() : "null";
+
             messageProvider.send(player,  Component.text("--------------").color(NamedTextColor.GRAY).decorate(TextDecoration.STRIKETHROUGH));
 
             messageProvider.send(player,  Component.text("ID: ", NamedTextColor.WHITE)
