@@ -1,5 +1,6 @@
 package com.github.DasJava.land.cmd;
 
+import com.github.DasJava.land.service.*;
 import com.github.DasJava005.cmdApi.reflection.annotations.*;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.event.ClickEvent;
@@ -13,10 +14,6 @@ import org.bukkit.entity.Player;
 import com.github.DasJava.land.Land;
 import com.github.DasJava.land.LandID;
 import com.github.DasJava.land.LandMotd;
-import com.github.DasJava.land.service.LandClaimService;
-import com.github.DasJava.land.service.LandMemberService;
-import com.github.DasJava.land.service.LandService;
-import com.github.DasJava.land.service.LandTeleportService;
 import com.github.DasJava.land.utils.MessageProvider;
 import com.github.DasJava.land.utils.Position3D;
 import org.jspecify.annotations.NonNull;
@@ -37,13 +34,15 @@ public class LandCommand {
     private final LandTeleportService teleportService;
     private final LandClaimService claimService;
     private final LandMemberService memberService;
+    private final LandMotdService motdService;
 
     public LandCommand(Executor mainThreadExecutor,
                        MessageProvider messageProvider,
                        LandService landService,
                        LandTeleportService teleportService,
                        LandClaimService claimService,
-                       LandMemberService memberService) {
+                       LandMemberService memberService,
+                       LandMotdService motdService) {
 
         this.mainThreadExecutor = mainThreadExecutor;
         this.messageProvider = messageProvider;
@@ -51,6 +50,7 @@ public class LandCommand {
         this.teleportService = teleportService;
         this.claimService = claimService;
         this.memberService = memberService;
+        this.motdService = motdService;
     }
 
     @Cmd("info")
@@ -197,6 +197,11 @@ public class LandCommand {
 
     @Cmd("motd")
     public void motd(@Sender Player player) {
+        motdShow(player);
+    }
+
+    @Cmd("motd show")
+    public void motdShow(@Sender Player player) {
         final LandID id = LandID.fromLocation(player.getLocation());
         landService.getLand(id).thenAcceptAsync(result -> {
             LandMotd motd = result.motd();
@@ -220,22 +225,21 @@ public class LandCommand {
         }, mainThreadExecutor);
     }
 
-    @Cmd("motd show")
-    public void motdShow(@Sender Player player) {
-        motd(player);
-    }
-
     @Cmd(value = "motd line set #lineNumber #msg")
     public void motdLineSet(@Sender Player player, @Arg("lineNumber") int lineNumber, @Greedy @Arg("msg") String msg) {
         final LandID id = LandID.fromLocation(player.getLocation());
 
-        landService.update(id, land -> {
-            LandMotd motd = land.motd().editor()
-                    .setLine(lineNumber, msg)
-                    .build();
-            return land.withMotd(motd);
-        });
-        messageProvider.send(player, "Changed motd");
+        motdService.setLine(id, player.getUniqueId(), lineNumber, msg).thenAcceptAsync(result -> {
+            switch (result) {
+                case SUCCESS -> messageProvider.send(player, Component.text("Successfully changed motd line.", NamedTextColor.GREEN));
+                case NO_PERMISSION -> messageProvider.send(player, Component.text("You have no permission to do that!", NamedTextColor.RED));
+            }
+        }, mainThreadExecutor);
+    }
+
+    @Cmd("show")
+    public void show(@Sender Player player) {
+        final LandID id = LandID.fromLocation(player.getLocation());
     }
 
 }

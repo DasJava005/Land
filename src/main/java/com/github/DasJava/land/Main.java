@@ -1,5 +1,6 @@
 package com.github.DasJava.land;
 
+import com.github.DasJava.land.service.*;
 import com.github.DasJava005.cmdApi.base.registry.CommandRegistry;
 import com.github.DasJava005.cmdApi.reflection.AnnotationCommandBuilder;
 import com.github.DasJava005.cmdApi.reflection.InputArgumentRegistry;
@@ -12,11 +13,7 @@ import com.github.DasJava.land.cmd.LandCommand;
 import com.github.DasJava.land.cmd.LandIDArgument;
 import com.github.DasJava.land.listeners.BlockBreakListener;
 import com.github.DasJava.land.listeners.LandChangeListener;
-import com.github.DasJava.land.service.LandClaimService;
-import com.github.DasJava.land.service.LandMemberService;
-import com.github.DasJava.land.service.LandTeleportService;
 import com.github.DasJava.land.service.cache.DefaultCache;
-import com.github.DasJava.land.service.LandService;
 import com.github.DasJava.land.service.repo.sqlite.SqLiteDatabase;
 import com.github.DasJava.land.service.repo.sqlite.SqLiteRepository;
 import com.github.DasJava.land.utils.MessageProvider;
@@ -54,6 +51,7 @@ public final class Main extends JavaPlugin {
         LandTeleportService teleportService = new LandTeleportService(service, mainThreadExecutor);
         LandClaimService landClaimService = new LandClaimService(service);
         LandMemberService memberService = new LandMemberService(service);
+        LandMotdService motdService = new LandMotdService(service);
 
         /*
             Commands
@@ -72,7 +70,8 @@ public final class Main extends JavaPlugin {
                         service,
                         teleportService,
                         landClaimService,
-                        memberService)
+                        memberService,
+                        motdService)
         ));
 
         /*

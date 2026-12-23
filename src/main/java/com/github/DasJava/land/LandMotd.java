@@ -24,11 +24,15 @@ public record LandMotd(List<String> lines, boolean visible) {
         return this.lines.isEmpty();
     }
 
+    public int numLines() {
+        return this.lines.size();
+    }
+
     public static class Editor {
         private final List<String> lines;
         private boolean visible;
 
-        public Editor(List<String> lines, boolean visible) {
+        private Editor(List<String> lines, boolean visible) {
             this.lines = new ArrayList<>(lines);
             this.visible = visible;
         }
@@ -56,6 +60,11 @@ public record LandMotd(List<String> lines, boolean visible) {
                 this.lines.add("");
             }
             this.lines.set(line, text);
+            return this;
+        }
+
+        public Editor removeLine(int line) {
+            this.lines.remove(line);
             return this;
         }
 
