@@ -11,7 +11,7 @@ import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
 import com.github.DasJava.land.cmd.LandCommand;
 import com.github.DasJava.land.cmd.LandIDArgument;
-import com.github.DasJava.land.listeners.BlockBreakListener;
+import com.github.DasJava.land.listeners.protection.BlockBreakListener;
 import com.github.DasJava.land.listeners.LandChangeListener;
 import com.github.DasJava.land.service.cache.DefaultCache;
 import com.github.DasJava.land.service.repo.sqlite.SqLiteDatabase;
@@ -53,6 +53,8 @@ public final class Main extends JavaPlugin {
         LandMemberService memberService = new LandMemberService(service);
         LandMotdService motdService = new LandMotdService(service);
 
+        LandEventService landEventService = new LandEventService(service);
+
         /*
             Commands
          */
@@ -77,7 +79,7 @@ public final class Main extends JavaPlugin {
         /*
             Listeners
          */
-        register(new BlockBreakListener(service));
+        register(new BlockBreakListener(landEventService, messageProvider));
         register(new LandChangeListener(service));
     }
 
