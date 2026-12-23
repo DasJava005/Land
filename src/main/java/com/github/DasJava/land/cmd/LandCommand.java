@@ -74,7 +74,7 @@ public class LandCommand {
                     .append(Component.text(land.name(), NamedTextColor.GREEN)));
 
             messageProvider.send(player, Component.text("Owner: ", NamedTextColor.WHITE)
-                    .append(Component.text(Objects.requireNonNull(Bukkit.getOfflinePlayer(land.owner()).getName()), NamedTextColor.YELLOW)));
+                    .append(Component.text(ownerName, NamedTextColor.YELLOW)));
 
             messageProvider.send(player, Component.text("Claimed at", NamedTextColor.WHITE)
                     .append(Component.text(messageProvider.formatInstant(land.createdAt()), NamedTextColor.WHITE)));
