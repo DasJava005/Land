@@ -1,5 +1,6 @@
 package com.github.DasJava.land;
 
+import com.github.DasJava.land.cmd.LandAdminCommand;
 import com.github.DasJava.land.service.*;
 import com.github.DasJava005.cmdApi.base.registry.CommandRegistry;
 import com.github.DasJava005.cmdApi.reflection.AnnotationCommandBuilder;
@@ -75,6 +76,8 @@ public final class Main extends JavaPlugin {
                         memberService,
                         motdService)
         ));
+
+        registry.registerCommands(builder.buildCommands(new LandAdminCommand(service, mainThreadExecutor, messageProvider)));
 
         /*
             Listeners
